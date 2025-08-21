@@ -1,0 +1,54 @@
+<html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para mi princesa</title>
+  <style>
+    body {
+      background-color: #fffafc;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    #mensaje {
+      font-size: 36px;
+      color: #d58cbf;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    #mensaje:hover {
+      transform: scale(1.05);
+    }
+
+    #flores {
+      margin-top: 30px;
+      display: none;
+    }
+
+    img {
+      max-width: 300px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <div id="mensaje" onclick="mostrarFlores()">
+    💖 Para mi princesa 💖
+  </div>
+
+  <div id="flores">
+    <img src="https://i.imgur.com/ZpIrWwl.png" alt="Ramo de flores pastel">
+  </div>
+
+  <script>
+    function mostrarFlores() {
+      document.getElementById('flores').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
